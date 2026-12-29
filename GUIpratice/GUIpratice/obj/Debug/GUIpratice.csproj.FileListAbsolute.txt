@@ -1,0 +1,11 @@
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\bin\Debug\GUIpratice.exe.config
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\bin\Debug\GUIpratice.exe
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\bin\Debug\GUIpratice.pdb
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\obj\Debug\GUIpratice.csproj.AssemblyReference.cache
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\obj\Debug\GUIpratice.Form1.resources
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\obj\Debug\GUIpratice.Properties.Resources.resources
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\obj\Debug\GUIpratice.csproj.GenerateResource.cache
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\obj\Debug\GUIpratice.csproj.CoreCompileInputs.cache
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\obj\Debug\GUIpratice.exe
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\obj\Debug\GUIpratice.pdb
+C:\Users\mikit\source\repos\GUIpratice\GUIpratice\obj\Debug\GUIpratice.RegisterForm.resources
