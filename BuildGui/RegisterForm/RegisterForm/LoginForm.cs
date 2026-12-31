@@ -19,5 +19,32 @@ namespace RegisterForm
         {
             Application.Exit();
         }
+
+        private void txtlogin_username_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtlogin_pass_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void chklogin_showpass_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnlogin_signin_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lnklbl_login_create_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            Register registerForm = new Register();
+            registerForm.Show();
+            this.Hide();
+        }
     }
 }
